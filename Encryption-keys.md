@@ -1,5 +1,6 @@
 # Encryption keys
 ## Brawl Stars
-### 11.108
+### 11.108 - 11.113
 * Key: 78BD03628030B86BCF17817DF13A3E9C0E8FD03F06F222A44C40CA70F3ECC748
+* Key version: 5
 * Salsa rounds: 19
