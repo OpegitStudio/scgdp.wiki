@@ -12,10 +12,22 @@
 |10108|KeepAlive|
 |14102|EndClientTurn|
 |20104|LoginOk|
+|20108|KeepAliveServer|
 |24101|OwnHomeData|
+|24111|AvailableServerCommand|
+|24112|UdpConnectionInfo|
+|24115|ServerError|
+|24301|AllianceData|
 ## Clash Royale
 ### 3.1186
 |**ID**|**Name**|
 |---|---|
+|18897|KeepAlive|
+|17508|EndClientTurn|
 |20677|LoginOk|
+|20069|KeepAliveServer|
 |24660|OwnHomeData|
+|28664|AvailableServerCommand|
+|29419|UdpConnectionInfo|
+|20457|ServerError|
+|25719|AllianceData|
