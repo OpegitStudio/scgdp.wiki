@@ -1,7 +1,7 @@
 # Messages
 |**ID**|**Name**|
 |---|---|
-|10100|ClientHello|
+|10100|[ClientHello](/OpegitStudio/scgdp/wiki/ClientHello-(Message))|
 |10101|Login|
 |20100|ServerHello|
 |20103|LoginFailed|
