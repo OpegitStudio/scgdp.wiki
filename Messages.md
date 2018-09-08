@@ -39,7 +39,7 @@
 |15665|KeepAlive|
 |17501|GoHome|
 |17104|EndClientTurn|
-|20677|LoginOk|
+|24662|LoginOk|
 |20069|KeepAliveServer|
 |25612|SectorState|
 |22006|OwnHomeData|
