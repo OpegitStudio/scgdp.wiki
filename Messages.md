@@ -40,7 +40,7 @@
 |17501|GoHome|
 |17104|EndClientTurn|
 |24662|LoginOk|
-|20069|KeepAliveServer|
+|20247|KeepAliveServer|
 |25612|SectorState|
 |22006|OwnHomeData|
 |25338|AvailableServerCommand|
